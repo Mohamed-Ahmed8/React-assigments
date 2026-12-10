@@ -18,7 +18,7 @@ const ShopingCart = () => {
 
     }
     const RemoveItem = (indexRemove)=> {
-        setItem(previousItem => previousItem.filter((item,index)=> index !== indexRemove))
+        setItem(previousItem => previousItem.filter((index)=> index !== indexRemove))
     }
     const increaseQuantity = (id) => {
     const updatedProducts = items.map((product) =>
