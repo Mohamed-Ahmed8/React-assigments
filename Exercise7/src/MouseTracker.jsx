@@ -6,6 +6,11 @@ const MouseTracker = () => {
     useEffect(()=>{
         const moseTracker = (e)=> setCoordinate({X: e.clientX, Y: e.clientY});
         window.addEventListener('mousemove',moseTracker);
+
+        return ()=>{
+            window.removeEventListener('mousemove', moseTracker);
+
+        }
     });
 
     return (
